@@ -26,17 +26,18 @@ Version 1.0, for Blender 5.0 and newer.
 
 ## Screenshots
 
-Open layers show what is animated most for their type: here a material, the bones of a character and a light.
+Open a layer to see what is animated most for its type: here a material, the bones of a character and a light.
+The values follow the playhead.
 
-![Open layers with their properties and keyframes](Preview.png)
+![Layers are opened one after the other, then the playhead is dragged](docs/layers.gif)
 
 The speed graph shows how fast a layer moves. The yellow handles change speed and influence.
 
-![The speed graph of a title that moves in and out](docs/speed-graph.png)
+![The value graph becomes the speed graph, then the handles of two keyframes are dragged](docs/speed-graph.gif)
 
 A right-click on a layer opens its menu, with the shortcuts and 16 label colors.
 
-![The right-click menu of a layer with the label colors](docs/layer-menu.png)
+![The right-click menu gives a layer another label color](docs/layer-menu.gif)
 
 ## Install
 
