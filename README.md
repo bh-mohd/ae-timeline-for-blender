@@ -201,6 +201,16 @@ blender --background --factory-startup --python-exit-code 1 --python tests/test_
 
 ## Credits and license
 
-Based on the open-source project [ae-timeline](https://github.com/kureichi/ae-timeline), changed and extended in
-December 2026. Free software under the GNU GPL, version 3 or later, see [LICENSE](./LICENSE). Not made by or connected
-to Adobe or the Blender Foundation.
+Based on the open-source project [ae-timeline](https://github.com/kureichi/ae-timeline) by kureichi, changed and
+extended by [bh-mohd](https://github.com/bh-mohd) in December 2026.
+
+**The code** is free software under the GNU GPL, version 3 or later, see [LICENSE](./LICENSE). You may use, change,
+share and sell it under these terms. If you share a changed version, keep these credits, say what you changed and when,
+and give the source code along under the same license.
+
+**The cover picture** (`Cover.jpg`, also seen in `docs/blender.png`) is not under the GPL. © 2026 bh-mohd, all rights
+reserved. Please ask before you use it anywhere else. The Blender logo on it belongs to the Blender Foundation.
+
+**Names and logos:** Adobe and After Effects are trademarks of Adobe. Blender is a registered trademark of the Blender
+Foundation. This project is not made by, connected to or approved by either of them, and the license of the code gives
+no right to use their names or logos.
