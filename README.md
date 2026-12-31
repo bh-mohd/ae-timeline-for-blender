@@ -8,11 +8,32 @@ Version 1.0, for Blender 5.0 and newer.
 
 ![AE Timeline](Preview.png)
 
+## Contents
+
+- [Install](#install)
+- [What a layer shows](#what-a-layer-shows)
+- [Mouse](#mouse)
+- [Shortcuts](#shortcuts)
+  - [Layers](#layers)
+  - [Keyframes, time and view](#keyframes-time-and-view)
+- [Speed graph](#speed-graph)
+- [Good to know](#good-to-know)
+- [Development](#development)
+- [Credits and license](#credits-and-license)
+
 ## Install
 
+Download `AE.TimeLine.For.Blender.V1.0.zip` from the
+[Releases page](https://github.com/bh-mohd/ae-timeline-for-blender/releases/latest). Do not unpack it.
+
+**The fastest way:** drag the ZIP file into the Blender window, drop it, and click **OK**.
+
+**Or from the menu:**
+
 1. In Blender: **Edit > Preferences > Add-ons**, the small arrow at the top right, **Install from Disk...**
-2. Choose the ZIP file. Do not unpack it.
-3. Restart Blender if an older version was installed before.
+2. Choose the ZIP file.
+
+Restart Blender if an older version was installed before.
 
 To open it, choose **AE Timeline** in the editor type menu of any area (in the General column).
 
@@ -76,7 +97,9 @@ Hold `Shift` while dragging layers, keyframes, markers or the playhead to snap.
 
 They are those of After Effects, and work while the pointer is over the timeline.
 
-**Layers** (the selected ones)
+### Layers
+
+For the selected layers.
 
 | Keys | Action |
 |---|---|
@@ -99,7 +122,7 @@ They are those of After Effects, and work while the pointer is over the timeline
 | `Ctrl+Alt+B` | work area around the layers, or around everything when none is selected |
 | `*` (number pad) or `Ctrl+8` | add a marker; with `Alt` its settings open too |
 
-**Keyframes, time and view**
+### Keyframes, time and view
 
 | Keys | Action |
 |---|---|
