@@ -8,10 +8,11 @@ An open layer shows the properties of its type: those of a light, a camera, a te
 
 Version 1.0, for Blender 5.0 and newer.
 
-![AE Timeline](Preview.png)
+![The AE Timeline below the 3D view in Blender](docs/blender.png)
 
 ## Contents
 
+- [Screenshots](#screenshots)
 - [Install](#install)
 - [What a layer shows](#what-a-layer-shows)
 - [Mouse](#mouse)
@@ -22,6 +23,20 @@ Version 1.0, for Blender 5.0 and newer.
 - [Good to know](#good-to-know)
 - [Development](#development)
 - [Credits and license](#credits-and-license)
+
+## Screenshots
+
+Open layers show what is animated most for their type: here a material, the bones of a character and a light.
+
+![Open layers with their properties and keyframes](Preview.png)
+
+The speed graph shows how fast a layer moves. The yellow handles change speed and influence.
+
+![The speed graph of a title that moves in and out](docs/speed-graph.png)
+
+A right-click on a layer opens its menu, with the shortcuts and 16 label colors.
+
+![The right-click menu of a layer with the label colors](docs/layer-menu.png)
 
 ## Install
 
