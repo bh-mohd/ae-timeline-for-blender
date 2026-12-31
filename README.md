@@ -1,3 +1,5 @@
+![AE Timeline for Blender](Cover.jpg)
+
 # AE Timeline for Blender
 
 A timeline that looks and works like the one in Adobe After Effects, as an editor of its own inside Blender.
